@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Dados/Dados.csproj" Id="d7a0c0cf-20aa-43cb-a9f4-1d09175e9f13" />
+  <Project Path="Negocios/Negocio.csproj" Id="662dbc6d-ff66-482f-aa76-8bb30b507a08" />
+  <Project Path="View/View.csproj" Id="5935a5b9-dd41-4f07-9700-8430f02a15d0" />
+</Solution>
