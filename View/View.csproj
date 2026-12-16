@@ -81,6 +81,10 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\Modelo\Modelo.csproj">
+      <Project>{a436f7db-07c0-49d6-bd3b-ea740f36e434}</Project>
+      <Name>Modelo</Name>
+    </ProjectReference>
     <ProjectReference Include="..\Negocios\Negocio.csproj">
       <Project>{662dbc6d-ff66-482f-aa76-8bb30b507a08}</Project>
       <Name>Negocio</Name>

@@ -48,6 +48,10 @@
       <Project>{d7a0c0cf-20aa-43cb-a9f4-1d09175e9f13}</Project>
       <Name>Dados</Name>
     </ProjectReference>
+    <ProjectReference Include="..\Modelo\Modelo.csproj">
+      <Project>{a436f7db-07c0-49d6-bd3b-ea740f36e434}</Project>
+      <Name>Modelo</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
