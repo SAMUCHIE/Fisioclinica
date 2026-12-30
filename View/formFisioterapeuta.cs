@@ -14,6 +14,7 @@ namespace View
         public formFisioterapeuta()
         {
             InitializeComponent();
+            grdFisioterapeutas.CellClick += grdFisioterapeutas_CellClick;
         }
 
         private void formFisioterapeuta_Load(object sender, EventArgs e)
