@@ -45,6 +45,7 @@
     <Compile Include="FisioterapeutaBLL.cs" />
     <Compile Include="PacienteBLL.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="TratamentoBLL.cs" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\Dados\Dados.csproj">
