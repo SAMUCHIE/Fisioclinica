@@ -53,6 +53,12 @@
     <Compile Include="Form1.Designer.cs">
       <DependentUpon>Form1.cs</DependentUpon>
     </Compile>
+    <Compile Include="formEspecialidade.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formEspecialidade.Designer.cs">
+      <DependentUpon>formEspecialidade.cs</DependentUpon>
+    </Compile>
     <Compile Include="formFisioterapeuta.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -69,6 +75,9 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="formEspecialidade.resx">
+      <DependentUpon>formEspecialidade.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="formPaciente.resx">
       <DependentUpon>formPaciente.cs</DependentUpon>
