@@ -65,6 +65,12 @@
     <Compile Include="formFisioterapeuta.Designer.cs">
       <DependentUpon>formFisioterapeuta.cs</DependentUpon>
     </Compile>
+    <Compile Include="formMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="formMain.Designer.cs">
+      <DependentUpon>formMain.cs</DependentUpon>
+    </Compile>
     <Compile Include="formPaciente.cs">
       <SubType>Form</SubType>
     </Compile>
