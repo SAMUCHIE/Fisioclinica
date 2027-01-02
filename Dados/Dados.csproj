@@ -43,6 +43,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="ConexaoSql.cs" />
+    <Compile Include="ConsultaDAL.cs" />
     <Compile Include="EspecialidadeDAL.cs" />
     <Compile Include="FisioterapeutaDAL.cs" />
     <Compile Include="IRepositorio.cs" />

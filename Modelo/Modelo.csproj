@@ -41,6 +41,8 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Consulta.cs" />
+    <Compile Include="DetalheConsulta.cs" />
     <Compile Include="Especialidade.cs" />
     <Compile Include="Fisioterapeuta.cs" />
     <Compile Include="Paciente.cs" />
